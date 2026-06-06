@@ -1,11 +1,8 @@
-# Brew and Chill
+<h1 align='center'> SnacksHub </h1>
 
 [**Live Demo**](https://github.com/Jhonnikek/brew-and-chill)  
 
-A simple CRUD for a restaurant, developed with **Flask** and **SQLite**.  
-It allows managing menus, customers, and orders in an easy and organized way.  
-
----
+A simple CRUD for a restaurant, developed with Flask and SQLite.
 
 ## Tech Stack
 
@@ -26,6 +23,7 @@ It allows managing menus, customers, and orders in an easy and organized way.
 ---
 
 ## Screenshots
+
 ![App Screenshot](./assets/home.png)  
 
 ---
